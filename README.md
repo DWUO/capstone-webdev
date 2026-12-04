@@ -24,7 +24,7 @@ A fully responsive, static HTML5 & CSS3 e-commerce storefront built without Java
 - **Mobile (`<= 540px`):** Full-width stacked search bar, centered hero text & actions, and single-column footer.
 
 ## How to Open Locally
-1. Download or clone the repository folder `capstone-anmol-trivedi-lab5`.
+1. Download or clone the repository folder `lab5-webdev`.
 2. Open `index.html` directly in any modern web browser (Chrome, Edge, Firefox, or Safari).
 3. Resize the browser window or toggle DevTools Device Mode (`Ctrl+Shift+M`) to inspect desktop, tablet, and mobile layouts.
 
